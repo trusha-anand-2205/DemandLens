@@ -1,0 +1,22 @@
+skills_extracted,total_courses,total_learners,avg_rating,total_trending_score
+aws,5,0,,0.0
+azure,1,0,,0.0
+bigquery,1,0,,0.0
+databricks,1,0,,0.0
+dbt,1,0,,0.0
+deep learning,20,0,,0.0
+etl,22,0,,0.0
+excel,10,0,,0.0
+gcp,6,0,,0.0
+llm,1,0,,0.0
+machine learning,27,0,,0.0
+mlops,1,0,,0.0
+nlp,22,0,,0.0
+pandas,1,0,,0.0
+power bi,24,0,,0.0
+python,38,0,,0.0
+snowflake,2,0,,0.0
+spark,1,0,,0.0
+sql,25,0,,0.0
+statistics,3,0,,0.0
+tableau,21,0,,0.0
